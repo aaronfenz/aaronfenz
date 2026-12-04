@@ -1,92 +1,83 @@
 # Hi there! I'm Fenzie Aaron Reyes 👋
 
-![Profile Banner](https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:312E81&height=200&section=header&text=Fenzie%20Aaron%20Reyes&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Computer%20Engineering%20%7C%20Human-Centered%20Technology&descAlignY=65&descSize=16)
+![Profile Banner](https://capsule-render.vercel.app/api?type=rect&color=0:111827,45:312E81,100:4F46E5&height=220&section=header&text=Fenzie%20Aaron%20Reyes&fontSize=42&fontColor=E0E7FF&font=Montserrat&animation=fadeIn&fontAlignY=42&desc=COMPUTER%20ENGINEERING%20%7C%20HUMAN-CENTERED%20TECHNOLOGY&descAlignY=65&descSize=14&descColor=C4B5FD)
 
-### Computer Engineering Student | Human-Computer Interaction Enthusiast
+<p align="center">
+  **Computer Engineering Student | Aspiring Human-Computer Interaction (HCI) Specialist**
+  
+  <img src="https://img.shields.io/badge/Focus-Human--Computer%20Interaction-6366F1?style=flat-square" />
+  <img src="https://img.shields.io/badge/University-TIP--QC-312E81?style=flat-square" />
+  <img src="https://img.shields.io/badge/Year-2nd%20Year-4F46E5?style=flat-square" />
+</p>
+
+---
+
+## About Me
 
 I'm a **2nd-year Computer Engineering student at the Technological Institute of the Philippines – Quezon City (TIP-QC)**, pursuing a specialization in **Human-Computer Interaction (HCI)**.
 
-I'm interested in the intersection of technology, design, and human behavior, particularly in creating digital experiences that are functional, accessible, intuitive, and centered around people's needs.
+I'm interested in the intersection of technology, design, and human behavior. I enjoy exploring how digital experiences can become more functional, accessible, intuitive, and meaningful to the people who use them.
 
----
-
-### 👨‍💻 About Me
-
-- 🎓 Currently pursuing BS Computer Engineering at TIP-QC.
-- 🎨 Exploring Human-Computer Interaction and user-centered design.
+- 🎓 Pursuing a Bachelor of Science in Computer Engineering.
+- 🎨 Exploring HCI, UI/UX, and user-centered design.
 - 💻 Developing my programming and software development skills.
-- 🧩 Interested in understanding how people interact with technology.
-- 🌱 Continuously learning and exploring new ideas in technology and design.
+- 🧩 Interested in how people interact with technology.
+- 🌱 Always open to learning new tools, concepts, and ideas.
 
-### 🎯 Areas of Interest
+## Areas of Interest
 
-- Human-Computer Interaction (HCI)
-- User Interface (UI) and User Experience (UX) Design
-- Interaction Design and Prototyping
-- Software Development
-- Data Structures and Algorithms
-- Accessibility and Inclusive Design
-- Human-Centered Technology
+| Area | What I'm Interested In |
+|---|---|
+| Human-Computer Interaction | Making technology easier and more natural to use |
+| UI/UX Design | Creating intuitive and accessible digital experiences |
+| Interaction Design | Improving how users interact with interfaces |
+| Software Development | Building practical and functional applications |
+| Data Structures & Algorithms | Developing logical and efficient solutions |
 
----
-
-### 🛠️ Technologies & Tools
+## Technologies & Tools
 
 **Programming Languages**
 
-![Programming Languages](https://skillicons.dev/icons?i=cpp,python)
+![C++ and Python](https://skillicons.dev/icons?i=cpp,python)
 
 **Web Technologies**
 
-![Web Technologies](https://skillicons.dev/icons?i=html)
+![HTML](https://skillicons.dev/icons?i=html)
 
-**Development Environments**
+**Development & Version Control**
 
-- Visual Studio Code
-- Dev-C++
+![Tools](https://skillicons.dev/icons?i=vscode,git,github)
 
-**Learning & Data Science Platforms**
+**Other Platforms**
 
-- Google Colab
-- Khan Academy
-- DataCamp
+Visual Studio Code · Dev-C++ · Google Colab · Khan Academy · DataCamp
 
-**Version Control**
+## Relevant Coursework
 
-![Version Control](https://skillicons.dev/icons?i=git,github)
+My Computer Engineering coursework has helped me build a foundation in programming, problem-solving, and technical concepts.
 
----
-
-### 📚 Relevant Coursework
-
-My technical foundation continues to develop through these Computer Engineering courses:
-
-| Course Code | Course Title | Programming Language / Technology |
+| Course Code | Course Title | Language / Technology |
 |---|---|---|
 | CPE007 | Programming Logic and Design Using C++ | C++ |
-| CPE201A | Computer System Administration and Troubleshooting | System Administration Tools |
+| CPE201A | Computer System Administration and Troubleshooting | — |
 | CPE009A | Object-Oriented Programming 1 | Python |
 | CPE009B | Object-Oriented Programming 2 Using Python | Python |
 | CPE010 | Data Structures and Algorithms | C++ |
-| CPE031 | Visualizations and Data Analysis | Python and HTML |
+| CPE031 | Visualizations and Data Analysis | Python, HTML |
 
----
+## Featured Project
 
-### 🚀 Featured Projects
+### CPE010 – Data Structures and Algorithms
 
-**[CPE010 – Data Structures and Algorithms](https://github.com/aaronfenz/CPE010---Data-Structures-and-Algorithms---Reyes)**
-
-A collection of hands-on activities and programming exercises focused on implementing data structures, algorithms, and problem-solving techniques using C++.
+A collection of programming activities and exercises focused on implementing data structures, algorithms, and problem-solving techniques using C++.
 
 [![DSA Repository](https://github-readme-stats.vercel.app/api/pin/?username=aaronfenz&repo=CPE010---Data-Structures-and-Algorithms---Reyes&theme=tokyonight&hide_border=true)](https://github.com/aaronfenz/CPE010---Data-Structures-and-Algorithms---Reyes)
 
----
+## Exploring Human-Computer Interaction
 
-### 🎨 Exploring Human-Computer Interaction
+I'm especially interested in creating technology that considers the needs, behavior, and experiences of its users.
 
-I'm particularly interested in how technology can become more intuitive, accessible, and meaningful through thoughtful design.
-
-Some areas I'm looking forward to exploring:
+Some areas I'd like to explore further:
 
 - User Research and Usability Testing
 - User Interface and User Experience Design
@@ -94,40 +85,42 @@ Some areas I'm looking forward to exploring:
 - Accessibility and Inclusive Design
 - Human-Centered Software Development
 
----
-
-### 🔭 Current Focus
+## Current Focus
 
 - Strengthening my C++ and Python programming fundamentals.
 - Exploring HCI principles and user-centered design.
 - Learning more about UI/UX design and usability.
 - Improving my understanding of web technologies.
-- Understanding how thoughtful design can improve people's experiences with technology.
+- Building projects that combine functionality with good user experiences.
 
 ---
 
-### 📊 GitHub Dashboard
+## GitHub Dashboard
 
-**GitHub Statistics**
+**Overall GitHub Statistics**
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aaronfenz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide_rank=true)
 
-**Most Used Programming Languages**
+**Most Used Languages**
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aaronfenz&layout=compact&theme=tokyonight&hide_border=true)
 
-**Contribution History by Year**
+**Contribution History**
 
 [![Contribution History](https://gitshine.com/card/aaronfenz?layout=years&theme=tokyonight)](https://gitshine.com/stats/aaronfenz)
 
 ---
 
-### 💡 My Design Philosophy
+## My Design Philosophy
 
-> Technology should not only work well; it should work well for the people who use it.
+> Good technology is not only about what it can do, but also about how people experience it.
 
-I believe that good technology goes beyond functionality. It should understand people's needs, provide meaningful experiences, and make everyday interactions easier.
+I believe that technology should be designed with people in mind. A good digital experience should be functional, accessible, and easy to understand.
 
 ---
 
-**Learning • Building • Designing • Improving**
+<p align="center">
+  **LEARNING · BUILDING · DESIGNING · IMPROVING**
+  
+  <sub>Fenzie Aaron A. Reyes | Computer Engineering | TIP-QC</sub>
+</p>
