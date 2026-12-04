@@ -29,6 +29,7 @@ I'm interested in the intersection of technology, design, and human behavior, pa
 
 **Programming Languages**
 - C++
+- Python
 
 **Development Tools & Platforms**
 - Git
