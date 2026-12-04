@@ -1,28 +1,12 @@
 # Fenzie Aaron Reyes
 
 <div align="center">
-
-<img src="https://ui-avatars.com/api/?name=F&background=273449&color=A5B4FC&size=100&bold=true&rounded=true" width="64" alt="Fenzie Avatar"/>
-
-### Fenzie Aaron Reyes
-
-**Computer Engineering Student · HCI Enthusiast**
-
-[GitHub](https://github.com/aaronfenz) · TIP Quezon City
-
-<br/>
-
-*Building technology around people.*
-
-<img src="https://img.shields.io/badge/Human--Computer%20Interaction-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/UI%20%2F%20UX-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/Software%20Development-047857?style=flat-square"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=120&section=header&text=Fenzie%20Aaron%20Reyes&fontSize=30&fontColor=FFFFFF&font=Montserrat&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Human-Centered%20Technology&descAlignY=70&descSize=13&descColor=E0E7FF" width="100%" alt="Fenzie Aaron Reyes Header"/>
 </div>
 
 ---
 
-## 01 · About Me
+## Building technology around people.
 
 I'm **Fenzie Aaron A. Reyes**, a second-year Computer Engineering student at the **Technological Institute of the Philippines – Quezon City (TIP-QC)**.
 
@@ -148,9 +132,7 @@ My Computer Engineering coursework has helped me develop a foundation in program
 ### CPE010 · Data Structures and Algorithms
 
 <a href="https://github.com/aaronfenz/CPE010---Data-Structures-and-Algorithms---Reyes">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=aaronfenz&repo=CPE010---Data-Structures-and-Algorithms---Reyes&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A5B4FC&icon_color=818CF8" alt="DSA Repository"/>
-
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aaronfenz&repo=CPE010---Data-Structures-and-Algorithms---Reyes&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A5B4FC&icon_color=818CF8" alt="DSA Repository"/>
 </a>
 
 </div>
@@ -213,7 +195,7 @@ I want to explore how good design principles can transform complex systems into 
 ### CONTRIBUTION HISTORY
 
 <a href="https://gitshine.com/stats/aaronfenz">
-<img src="https://gitshine.com/card/aaronfenz?layout=years&theme=tokyonight" width="100%" alt="GitHub Contribution History"/>
+  <img src="https://gitshine.com/card/aaronfenz?layout=years&theme=tokyonight" width="100%" alt="GitHub Contribution History"/>
 </a>
 
 <br/>
@@ -253,7 +235,7 @@ For me, the goal is not simply to build something that works, but to create some
 Computer Engineering Student · TIP Quezon City
 
 <a href="https://github.com/aaronfenz">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <sub>Building one project at a time.</sub>
