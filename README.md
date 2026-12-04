@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=120&section=header&text=Fenzie%20Aaron%20Reyes&fontSize=30&fontColor=FFFFFF&font=Montserrat&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Human-Centered%20Technology&descAlignY=70&descSize=13&descColor=E0E7FF" width="100%" alt="Fenzie Aaron Reyes Header"/>
 </div>
@@ -178,18 +177,6 @@ I want to explore how good design principles can transform complex systems into 
 ## 09 · GitHub Dashboard
 
 <div align="center">
-
-### GITHUB STATISTICS
-
-<img src="https://github-readme-stats.vercel.app/api?username=aaronfenz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide_rank=true&bg_color=0D1117&title_color=A5B4FC&icon_color=818CF8&text_color=C9D1D9" width="90%" alt="GitHub Statistics"/>
-
-<br/><br/>
-
-### MOST USED LANGUAGES
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronfenz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A5B4FC&text_color=C9D1D9" width="65%" alt="Most Used Languages"/>
-
-<br/><br/>
 
 ### CONTRIBUTION HISTORY
 
